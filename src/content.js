@@ -59,8 +59,8 @@ export const SESSIONS = [
   {
     id: 'advanced-patterns',
     number: '02',
-    title: 'Build it - Advanced patterns',
-    shortTitle: 'Build it - Advanced patterns',
+    title: 'Build it - RAG patterns with Foundry IQ',
+    shortTitle: 'Build it - RAG patterns with Foundry IQ',
     track: 'Ground',
     subtitle: 'Ground the agent with retrieval (RAG)',
     ownerId: 'yash',
@@ -223,7 +223,7 @@ export const PERSONAS = [
 
 export const TEAM = [
   { id: 'sharanya', name: 'Sharanya Konandur', initials: 'SK', role: 'Session owner', focus: 'Build it - Foundations', accent: ACCENT.build, photo: 'speakers/sharanya.jpg' },
-  { id: 'yash', name: 'Yash Singh', initials: 'YS', role: 'Session owner', focus: 'Build it - Advanced patterns', accent: ACCENT.ground, photo: 'speakers/yash.jpg' },
+  { id: 'yash', name: 'Yash Singh', initials: 'YS', role: 'Session owner', focus: 'Build it - RAG patterns with Foundry IQ', accent: ACCENT.ground, photo: 'speakers/yash.jpg' },
   { id: 'garima', name: 'Garima Agrawal', initials: 'GA', role: 'Session owner', focus: 'Evaluate it', accent: ACCENT.evaluate, photo: 'speakers/garima.jpg' },
   { id: 'youssef', name: 'Youssef Baccouche', initials: 'YB', role: 'Session owner', focus: 'Deploy it', accent: ACCENT.deploy, photo: 'speakers/youssef.jpg' },
   { id: 'mathieu', name: 'Mathieu Rietman', initials: 'MR', role: 'Session owner', focus: 'Operate and integrate it', accent: ACCENT.operate, photo: 'speakers/mathieu.jpg' },
@@ -478,7 +478,7 @@ export const REGISTRATION_NOTICE = REGISTRATION_OPENS_SOON ? REGISTRATION_SOON :
 export const FAQ = [
   {
     q: 'What are the session topics?',
-    a: 'Build it - Foundations, Build it - Advanced patterns, Evaluate it, Deploy it, Operate and integrate it, and Govern it: the agent lifecycle in Microsoft Foundry, from a working agent to deployment, operations and organisational governance.',
+    a: 'Build it - Foundations, Build it - RAG patterns with Foundry IQ, Evaluate it, Deploy it, Operate and integrate it, and Govern it: the agent lifecycle in Microsoft Foundry, from a working agent to deployment, operations and organisational governance.',
   },
   {
     q: 'When does it start?',

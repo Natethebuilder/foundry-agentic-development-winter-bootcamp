@@ -35,7 +35,7 @@ All five questions are required, and the text answers are single line. Every dat
 3. **Re-enter company email address**: text, restricted to email addresses. Subtitle: "Enter the same address again to confirm it."
 4. **Which date would you like to attend each session?**: Likert, one row per session and one column per date, plus "Not attending". Subtitle: "Select one date per session. Choose “Not attending” to skip a session. All times are CET (UTC+1)." The rows are the session names, as on the site, with their times:
    - Session 1: Build it - Foundations (09:00–10:00)
-   - Session 2: Build it - Advanced patterns (10:00–11:00)
+   - Session 2: Build it - RAG patterns with Foundry IQ (10:00–11:00)
    - Session 3: Evaluate it (11:00–12:00)
    - Session 4: Deploy it (12:30–13:30)
    - Session 5: Operate and integrate it (13:30–14:30)
